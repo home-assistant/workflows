@@ -138,6 +138,8 @@ jobs:
   lint-shellcheck:
     name: ShellCheck
     runs-on: ubuntu-latest
+    env:
+      SHELLCHECK_VERSION: v0.12.0
     steps:
       - name: Check out code from GitHub
         uses: actions/checkout@v7.0.1
@@ -149,6 +151,7 @@ jobs:
         env:
           SHELLCHECK_OPTS: -e SC1008 -s bash -x
         with:
+          version: ${{ env.SHELLCHECK_VERSION }}
           # Names of scripts with custom shebangs that the action would not
           # discover on its own:
           additional_files: >-
