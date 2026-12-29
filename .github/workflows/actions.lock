@@ -18,7 +18,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'home-assistant/actions@2026.11.0'
         - 'home-assistant/builder@2026.09.0'
-        - 'peter-evans/repository-dispatch@v4.0.1'
+        - 'peter-evans/repository-dispatch@v4.0.2'
         - 'sigstore/cosign-installer@v4.1.4'
     '.github/workflows/app-release-drafter.yaml':
         - 'release-drafter/release-drafter@v8.1.0'
@@ -108,9 +108,9 @@ dependencies:
         commit: 'sha1-00cae500b08a931fb5698e11e79bfbd38e612a38'
         owner_id: 15093472
         repo_id: 174679242
-    'peter-evans/repository-dispatch@v4.0.1':
-        ref: 'v4.0.1'
-        commit: 'sha1-28959ce8df70de7be546dd1250a005dd32156697'
+    'peter-evans/repository-dispatch@v4.0.2':
+        ref: 'v4.0.2'
+        commit: 'sha1-3f40440ec41d4ddbb8d5547227de8c83cd0ca85d'
         owner_id: 18365890
         repo_id: 220359305
     'release-drafter/release-drafter@v8.1.0':
