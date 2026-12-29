@@ -7,15 +7,20 @@ template: |
 
 categories:
   - title: Dependencies
-    labels:
-      - dependencies
+    when:
+      labels:
+        - dependencies
     collapse-after: 0
-version-resolver:
-  major:
-    labels:
-      - breaking-change
-  minor:
-    labels:
-      - new-feature
-      - enhancement
-  default: patch
+  - type: version-resolver
+    semver-increment: major
+    when:
+      labels:
+        - breaking-change
+  - type: version-resolver
+    semver-increment: minor
+    when:
+      labels:
+        - new-feature
+        - enhancement
+  - type: version-resolver
+    semver-increment: patch
