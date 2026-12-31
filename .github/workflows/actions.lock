@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/app-ci.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
-        - 'frenck/action-app-linter@v2.21.3'
+        - 'frenck/action-app-linter@v3.0.0'
         - 'hadolint/hadolint-action@v3.5.0'
         - 'home-assistant/actions@2026.11.0'
         - 'home-assistant/builder@2026.09.0'
@@ -60,9 +60,9 @@ dependencies:
         commit: 'sha1-37fe631027851001ddb9b187196cc803df7f5f0e'
         owner_id: 5429470
         repo_id: 288485773
-    'frenck/action-app-linter@v2.21.3':
-        ref: 'v2.21.3'
-        commit: 'sha1-479f4f053b96ed00a83ce2c7d8f858e22475aa98'
+    'frenck/action-app-linter@v3.0.0':
+        ref: 'v3.0.0'
+        commit: 'sha1-95b30c46a7dce97b6fcf8ac4b0eee296b95fedec'
         owner_id: 195327
         repo_id: 329084004
     'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066':

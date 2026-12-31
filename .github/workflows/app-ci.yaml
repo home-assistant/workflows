@@ -96,7 +96,7 @@ jobs:
           persist-credentials: false
 
       - name: Run app linter
-        uses: frenck/action-app-linter@v2.21.3
+        uses: frenck/action-app-linter@v3.0.0
         with:
           path: ./${{ needs.information.outputs.target }}
 
